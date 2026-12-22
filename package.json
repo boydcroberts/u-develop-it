@@ -20,7 +20,7 @@
   "homepage": "https://github.com/coleyrockin/u-develop-it#readme",
   "dependencies": {
     "express": "^4.21.2",
-    "mysql2": "^3.10.0"
+    "mysql2": "^3.25.0"
   },
   "devDependencies": {
     "jest": "^28.1.3"
